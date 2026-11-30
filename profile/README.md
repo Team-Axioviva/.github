@@ -1,11 +1,10 @@
-# Axioviva
-### Bringing Axioms to Life.
+# Axioviva <br> Bringing Axioms to Life
 
 **Axioviva** is a technical community dedicated to mathematical visualization, mathematical animation, and the exploration of related development tools, co-founded by **Yingkai Nicky Niu** and **Tagin T**.
 
-The name Axioviva combines *Axiom* with *Viva* (alive, full of life), meaning "living axioms" — so that abstract mathematical logic is no longer confined to symbols and derivations on paper, but is presented to people through dynamic, intuitive, and expressive visual forms.
+The name Axioviva combines *Axiom* with *Viva* (alive, full of life), meaning "living axioms", so that abstract mathematical logic is no longer confined to symbols and derivations on paper, but is presented to people through dynamic, intuitive, and expressive visual forms.
 
-We believe that mathematics is not only a rigorous system of symbols, but also a language of thought that can be observed, explored, and presented dynamically. Mathematical animation should not merely decorate knowledge — it should become a tool for understanding mathematical structures, revealing mathematical relationships, and exploring mathematical ideas.
+We believe that mathematics is not only a rigorous system of symbols, but also a language of thought that can be observed, explored, and presented dynamically. Mathematical animation should not merely decorate knowledge, but become a tool for understanding mathematical structures, revealing mathematical relationships, and exploring mathematical ideas.
 
 ## Our Mission
 
@@ -30,6 +29,7 @@ Through GPU acceleration, rendering-pipeline optimization, and an interactive de
 Axioviva's exploration is not limited to a single rendering engine.
 
 We also focus on:
+
 - **Mathematical Visualization**: exploring visual representations of abstract mathematical objects and complex mathematical relationships.
 - **Graphics Engineering**: studying modern GPU architectures, graphics APIs, and high-performance rendering techniques.
 - **Developer Experience**: improving the development workflow of mathematical animation and lowering the cost of using and creating tools.
@@ -56,3 +56,5 @@ Responsible for community building, project direction, and explorations in mathe
 Responsible for core software development and graphics-rendering technology.
 
 Axioviva currently develops in an open collaborative form, and welcomes developers interested in mathematics, computer graphics, animation technology, and open-source software to participate.
+
+
