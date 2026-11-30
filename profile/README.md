@@ -18,7 +18,7 @@ By building high-performance visualization tools and an open development environ
 
 ### real-time-manim
 
-Axioviva's flagship project is **real-time-manim**, a high-performance real-time rendering engine for the Manim animation ecosystem.
+Axioviva's flagship project is **[real-time-manim](https://github.com/Team-Axioviva/real-time-manim)**, a high-performance real-time rendering engine for the Manim animation ecosystem.
 
 The project builds its rendering pipeline on the Vulkan graphics API and optimizes the performance bottlenecks in the traditional Manim workflow. Compared with Manim Community Edition (ManimCE), real-time-manim achieves roughly a 5–10× rendering performance improvement in specific test scenarios.
 
