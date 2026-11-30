@@ -1,6 +1,6 @@
 # Axioviva <br> Bringing Axioms to Life
 
-**Axioviva** is a technical community dedicated to mathematical visualization, mathematical animation, and the exploration of related development tools, co-founded by **[Yingkai Nicky Niu]** and **Tagin T**.
+**Axioviva** is a technical community dedicated to mathematical visualization, mathematical animation, and the exploration of related development tools, co-founded by **[Yingkai Nicky Niu](https://github.com/PiToTheOneHalvth)** and **[Tagin T](https://github.com/BEGINWITHF)**.
 
 The name Axioviva combines *Axiom* with *Viva* (alive, full of life), meaning "living axioms", so that abstract mathematical logic is no longer confined to symbols and derivations on paper, but is presented to people through dynamic, intuitive, and expressive visual forms.
 
