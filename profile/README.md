@@ -1,6 +1,6 @@
 # Axioviva <br> Bringing Axioms to Life
 
-**Axioviva** is a technical community for mathematical visualization and animation, co-founded by **[Yingkai Nicky Niu](https://github.com/PiToTheOneHalvth)** and **[Tagin T](https://github.com/BEGINWITHF)**. We build open, high-performance tools that make abstract mathematics visible, explorable, and alive.
+**Axioviva** is a technical community for mathematical visualization and animation. We build open, high-performance tools that make abstract mathematics visible, explorable, and alive.
 
 ## Our Work
 
@@ -14,8 +14,8 @@ Beyond rendering, we explore mathematical visualization, GPU graphics engineerin
 
 ## Founders
 
-**Yingkai Nicky Niu** — Co-founder · community building, project direction, mathematical visualization
+**[Yingkai Nicky Niu](https://github.com/PiToTheOneHalvth)** — Co-founder · community building, project direction, mathematical visualization
 
-**Tagin T** — Co-founder · core software development, graphics-rendering technology
+**[Tagin T](https://github.com/BEGINWITHF)** — Co-founder · core software development, graphics-rendering technology
 
 Axioviva develops in the open — developers interested in mathematics, computer graphics, animation technology, and open-source software are welcome to join.
