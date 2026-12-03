@@ -12,10 +12,4 @@ Beyond rendering, we explore mathematical visualization, GPU graphics engineerin
 
 **We do not seek to simplify mathematics by removing its rigor. We seek to make its rigor visible.**
 
-## Founders
-
-**[Yingkai Nicky Niu](https://github.com/PiToTheOneHalvth)** — Co-founder · community building, project direction, mathematical visualization
-
-**[Tagin T](https://github.com/BEGINWITHF)** — Co-founder · core software development, graphics-rendering technology
-
-Axioviva develops in the open — developers interested in mathematics, computer graphics, animation technology, and open-source software are welcome to join.
+> Axioviva develops in the open — developers interested in mathematics, computer graphics, animation technology, and open-source software are welcome to join.
